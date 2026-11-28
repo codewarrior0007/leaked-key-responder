@@ -1,0 +1,7 @@
+# Use Gitleaks' default rules, but ignore the intentionally fake keys in tests/.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fake credentials used as test fixtures"
+paths = ['''(^|/)tests/''']

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leaked-key-responder"
+version = "0.1.0"
+description = "Automate the git-side incident response to a leaked API key: scan, harden, scrub history, verify, report."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aqeel Khan" }]
+requires-python = ">=3.9"
+dependencies = ["git-filter-repo>=2.38"]
+keywords = ["security", "secrets", "git", "incident-response", "api-key", "devsecops"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX",
+    "Operating System :: MacOS",
+    "Topic :: Security",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+leaked-key-responder = "leaked_key_responder:main"
+
+[project.urls]
+Homepage = "https://github.com/codewarrior0007/leaked-key-responder"
+Issues = "https://github.com/codewarrior0007/leaked-key-responder/issues"
+
+[tool.setuptools]
+py-modules = ["leaked_key_responder"]
