@@ -18,7 +18,7 @@ It follows the workflow in freeCodeCamp's
 
 ## Install
 
-Requires git and Python 3.9+ (Linux or macOS).
+Requires git and Python 3.10+ (Linux or macOS).
 
 ```bash
 pip install git+https://github.com/codewarrior0007/leaked-key-responder.git

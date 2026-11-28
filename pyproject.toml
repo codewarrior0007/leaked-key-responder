@@ -9,7 +9,7 @@ description = "Automate the git-side incident response to a leaked API key: scan
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Aqeel Khan" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["git-filter-repo>=2.38"]
 keywords = ["security", "secrets", "git", "incident-response", "api-key", "devsecops"]
 classifiers = [
